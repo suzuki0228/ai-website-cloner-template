@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  title: "SiteForge AI — Intelligent Website Reconstruction",
+  description:
+    "Reconstruct any website as a modern Next.js app. AI-driven design extraction, component generation, and pixel-perfect rebuilds.",
 };
 
 export default function RootLayout({

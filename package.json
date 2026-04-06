@@ -1,27 +1,27 @@
 {
-  "name": "ai-website-clone-template",
-  "version": "0.3.1",
+  "name": "siteforge-ai",
+  "version": "1.0.0",
   "private": true,
-  "description": "Clone any website into a clean, modern Next.js codebase using AI coding agents",
-  "author": "JCodesMore",
+  "description": "Reconstruct any website as a modern Next.js app — AI-driven design extraction and component generation",
+  "author": "suzuki0228",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template.git"
+    "url": "https://github.com/suzuki0228/ai-website-cloner-template.git"
   },
-  "homepage": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "homepage": "https://github.com/suzuki0228/ai-website-cloner-template",
   "bugs": {
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template/issues"
+    "url": "https://github.com/suzuki0228/ai-website-cloner-template/issues"
   },
   "keywords": [
-    "claude-code",
-    "website-clone",
-    "reverse-engineering",
+    "siteforge",
+    "website-reconstruction",
+    "design-extraction",
     "nextjs",
-    "ai",
-    "template",
+    "ai-agents",
     "tailwindcss",
-    "shadcn-ui"
+    "shadcn-ui",
+    "component-generation"
   ],
   "engines": {
     "node": ">=24"
